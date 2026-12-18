@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hey there, I'm Kory-Delaney60 🌿
 
-<!--
-**Kory-Delaney60/Kory-Delaney60** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DevOps engineer · C++ & Python
 
-Here are some ideas to get you started:
+**Things I build with:** Ruby, Haskell, JavaScript & Node.js, Python & pandas, JavaScript, JavaScript & React
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Who am I
+
+- 🌱 Learning Hindi and Portuguese
+- 💬 Ask me about self-hosting
+- 🗣️ Native Catalan, fluent French
+- 🔭 Currently building my dotfiles
+
+### Spoken languages
+
+- Speaks Estonian & Dutch
+
+### Currently
+
+- 🔨 Building a bot for personal use
+- 📍 Around Lviv, Ukraine
